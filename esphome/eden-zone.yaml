@@ -59,10 +59,10 @@ sensor:
     internal: true
     update_interval: 10s
     filters:
-      # Two-point calibration — fill after cal (two-way door, device data).
+      # Two-point calibration in Apera buffers, 2026-12-06 (two-way door, device data).
       - calibrate_linear:
-          - 0.0 -> 0.0
-          - 3.0 -> 14.0
+          - 1.485 -> 7.0
+          - 2.019 -> 4.0
 
   - platform: copy           # the published role sensor: sensor.eden_<zone>_ph
     source_id: eden_${zone}_ph_raw
